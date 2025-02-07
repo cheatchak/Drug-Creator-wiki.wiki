@@ -1,7 +1,7 @@
 Welcome to the Drug-Creator-wiki wiki!
 All the things that the minecraft drug creator mod adds are: Ephedrine, Red Phosphorus, Iodine, Lithium Metal Anhydrous Ammonia, Acetone, Descylated Water, Chloric Acid, Hydroxide, Ethanol, Bowl of Ephedrine and Acetone, Blue Meth, Meth Sword, Meth Pickaxe, Meth Ax, Meth Shovel , Meth Hoe, Meth Ingot, Raw Meth, Meth Nugget, Meth Block, Meth Ore, Meth Creeper, Old Meth Creeper, Villager Chemicalian, Coca Plant, Meth Ilusioner, Villager Drug Dealer, Cocaine Sword, Filter Block
 ![image](https://github.com/user-attachments/assets/dcecaac2-2549-473d-bfd6-04e53841e27d)
-All Craftings 
+All Craftings :
 ![Zrzut ekranu 2025-02-07 120103](https://github.com/user-attachments/assets/f837dbfd-f721-42ba-b656-9c5cb674e8cd)
 ![Zrzut ekranu 2025-02-07 120116](https://github.com/user-attachments/assets/115b9241-96c4-4dee-a3c5-4f64ae0945e6)
 ![Zrzut ekranu 2025-02-07 120126](https://github.com/user-attachments/assets/23552125-0183-4bc6-bb16-516cdc87c9f8)
